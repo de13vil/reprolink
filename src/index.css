@@ -1,0 +1,305 @@
+:root {
+  font-family: system-ui, sans-serif;
+  color: #1f2937;
+  background: #f9fafb;
+  font-synthesis: none;
+  text-rendering: optimizeLegibility;
+  -webkit-font-smoothing: antialiased;
+}
+
+body {
+  margin: 0;
+  min-width: 320px;
+  min-height: 100vh;
+}
+
+.page {
+  width: min(100% - 32px, 720px);
+  margin: 48px auto;
+}
+
+.report-card {
+  padding: 32px;
+  border: 1px solid #e5e7eb;
+  border-radius: 12px;
+  background: #fff;
+  box-shadow: 0 8px 24px rgb(31 41 55 / 6%);
+}
+
+.page-header {
+  margin-bottom: 28px;
+}
+
+.page-header-row {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 16px;
+  align-items: flex-start;
+  justify-content: space-between;
+}
+
+.page-header h1,
+.page-header p,
+.report-preview h2,
+.report-preview h3,
+.shared-report h3,
+.preview-field h4,
+.preview-field p,
+.verdict-section h4 {
+  margin: 0;
+}
+
+.page-header h1 {
+  margin-bottom: 8px;
+}
+
+.page-header p {
+  color: #4b5563;
+}
+
+.report-form {
+  display: grid;
+  gap: 10px;
+}
+
+.report-form label,
+.share-box label {
+  font-weight: 600;
+}
+
+.report-form input,
+.report-form textarea,
+.share-controls input {
+  box-sizing: border-box;
+  width: 100%;
+  padding: 10px 12px;
+  border: 1px solid #9ca3af;
+  border-radius: 6px;
+  color: inherit;
+  font: inherit;
+}
+
+.report-form input,
+.report-form textarea {
+  margin-bottom: 10px;
+}
+
+.report-form textarea {
+  resize: vertical;
+}
+
+.report-form input:focus,
+.report-form textarea:focus,
+.share-controls input:focus {
+  border-color: #2563eb;
+  outline: 2px solid rgb(37 99 235 / 20%);
+}
+
+.report-form button,
+.secondary-btn,
+.verdict-btn {
+  padding: 10px 16px;
+  border: 0;
+  border-radius: 6px;
+  font: inherit;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+.report-form button {
+  justify-self: start;
+  background: #2563eb;
+  color: #fff;
+}
+
+.report-form button:disabled,
+.verdict-btn:disabled {
+  opacity: 0.65;
+  cursor: not-allowed;
+}
+
+.secondary-btn {
+  background: #1f2937;
+  color: #fff;
+  white-space: nowrap;
+}
+
+.secondary-link {
+  display: inline-flex;
+  align-items: center;
+  padding: 10px 14px;
+  border: 1px solid #d1d5db;
+  border-radius: 6px;
+  color: #1f2937;
+  background: #f9fafb;
+  font-weight: 600;
+  text-decoration: none;
+  white-space: nowrap;
+}
+
+.secondary-link:hover {
+  background: #f3f4f6;
+}
+
+.form-error {
+  margin: 0 0 8px;
+  padding: 10px 12px;
+  border: 1px solid #fecaca;
+  border-radius: 6px;
+  background: #fef2f2;
+  color: #b91c1c;
+}
+
+.status-note {
+  margin: 0;
+  color: #4b5563;
+}
+
+.report-preview {
+  margin-top: 32px;
+  padding-top: 24px;
+  border-top: 1px solid #e5e7eb;
+}
+
+.report-preview h2 {
+  margin-bottom: 16px;
+}
+
+.share-box {
+  margin-bottom: 20px;
+  padding: 14px;
+  border: 1px solid #dbeafe;
+  border-radius: 8px;
+  background: #eff6ff;
+}
+
+.share-box label {
+  display: block;
+  margin-bottom: 8px;
+}
+
+.share-controls {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  align-items: center;
+}
+
+.share-controls input {
+  flex: 1 1 240px;
+  background: #fff;
+}
+
+.report-preview h3,
+.shared-report h3 {
+  margin-bottom: 8px;
+}
+
+.report-id {
+  margin: 0 0 18px;
+  color: #4b5563;
+  font-size: 0.95rem;
+}
+
+.report-id code {
+  padding: 2px 6px;
+  border-radius: 4px;
+  background: #f3f4f6;
+  color: #111827;
+}
+
+.preview-field + .preview-field {
+  margin-top: 16px;
+}
+
+.preview-field h4 {
+  margin-bottom: 4px;
+}
+
+.preview-field p {
+  white-space: pre-wrap;
+}
+
+.verdict-banner {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  align-items: center;
+  margin-bottom: 18px;
+}
+
+.verdict-label {
+  color: #4b5563;
+  font-weight: 600;
+}
+
+.verdict-badge {
+  display: inline-block;
+  padding: 4px 10px;
+  border-radius: 999px;
+  font-size: 0.9rem;
+  font-weight: 600;
+}
+
+.verdict-pending {
+  background: #f3f4f6;
+  color: #374151;
+}
+
+.verdict-reproduced {
+  background: #dcfce7;
+  color: #166534;
+}
+
+.verdict-not_reproduced {
+  background: #fef3c7;
+  color: #92400e;
+}
+
+.verdict-section {
+  margin-top: 28px;
+  padding-top: 20px;
+  border-top: 1px solid #e5e7eb;
+}
+
+.verdict-section h4 {
+  margin-bottom: 4px;
+}
+
+.verdict-help {
+  margin: 0 0 14px;
+  color: #4b5563;
+}
+
+.verdict-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px;
+  margin-bottom: 12px;
+}
+
+.verdict-btn-reproduced {
+  background: #16a34a;
+  color: #fff;
+}
+
+.verdict-btn-not-reproduced {
+  background: #d97706;
+  color: #fff;
+}
+
+.verdict-btn.is-selected {
+  outline: 3px solid rgb(31 41 55 / 30%);
+  outline-offset: 2px;
+}
+
+@media (max-width: 520px) {
+  .page {
+    width: min(100% - 24px, 720px);
+    margin: 24px auto;
+  }
+
+  .report-card {
+    padding: 20px;
+  }
+}
